@@ -79,7 +79,8 @@ ancienne qui nommait le remote de développement `Aparte`.
 
 Alexandre veut une installation Mac aussi simple que possible. Ce choix reste
 pertinent si le portage reprend. La note mémoire ancienne posait encore le
-compte Apple comme arbitrage ; `CLAUDE.md` et les plans M7 contiennent des
+compte Apple comme arbitrage ; `docs/invariants-macos.md` (repris du
+`CLAUDE.md` le 12 décembre 2026) et les plans M7 contiennent des
 décisions ultérieures. Reprendre les faits actuels avant de rouvrir cette question.
 Ne pas poursuivre M6/M7 parce qu'un ancien relais de session le propose.
 
